@@ -1,0 +1,625 @@
+{
+  "@context": "https://frost.met.no/schema",
+  "@type": "SourceResponse",
+  "apiVersion": "v0",
+  "license": "https://creativecommons.org/licenses/by/3.0/no/",
+  "createdAt": "2026-11-27T10:27:59Z",
+  "queryTime": 1.667,
+  "currentItemCount": 20,
+  "itemsPerPage": 20,
+  "offset": 0,
+  "totalItemCount": 20,
+  "currentLink": "https://frost.met.no/sources/v0.jsonld?ids=SN94800%2CSN93700%2CSN90450%2CSN89350%2CSN83300%2CSN77850%2CSN71550%2CSN73800%2CSN63420%2CSN66850%2CSN50540%2CSN54600%2CSN47300%2CSN25540%2CSN5350%2CSN1650%2CSN18700%2CSN14550%2CSN42650%2CSN38600",
+  "data": [
+    {
+      "@type": "SensorSystem",
+      "id": "SN18700",
+      "name": "OSLO - BLINDERN",
+      "shortName": "Oslo (Blindern)",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1492,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          10.72,
+          59.9423
+        ],
+        "nearest": false
+      },
+      "masl": 94,
+      "validFrom": "1931-01-01T00:00:00.000Z",
+      "county": "OSLO",
+      "countyId": 3,
+      "municipality": "OSLO",
+      "municipalityId": 301,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01492",
+        "0-20001-0-01492",
+        "0-20008-0-OSL",
+        "10.240.10.11:6785",
+        "10.240.10.15",
+        "10.249.0.196",
+        "10.249.2.153",
+        "157.249.0.180:6785"
+      ],
+      "wigosId": "0-20000-0-01492"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN5350",
+      "name": "NORD-ODAL",
+      "shortName": "Nord-Odal",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          11.5590577,
+          60.3882026
+        ],
+        "nearest": false
+      },
+      "masl": 147,
+      "validFrom": "1895-07-01T00:00:00.000Z",
+      "county": "INNLANDET",
+      "countyId": 34,
+      "municipality": "NORD-ODAL",
+      "municipalityId": 3414,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "10.249.1.17"
+      ],
+      "wigosId": "0-578-0-5350"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN83300",
+      "name": "STEIGEN",
+      "shortName": "Steigen",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          15.1105066,
+          67.9225693
+        ],
+        "nearest": false
+      },
+      "masl": 31,
+      "validFrom": "1915-06-18T00:00:00.000Z",
+      "county": "NORDLAND",
+      "countyId": 18,
+      "municipality": "STEIGEN",
+      "municipalityId": 1848,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-83300"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN1650",
+      "name": "STRØMSFOSS SLUSE",
+      "shortName": "Strømsfoss",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          11.6599,
+          59.3006
+        ],
+        "nearest": false
+      },
+      "masl": 113,
+      "validFrom": "1883-01-01T00:00:00.000Z",
+      "county": "ØSTFOLD",
+      "countyId": 31,
+      "municipality": "AREMARK",
+      "municipalityId": 3124,
+      "ontologyId": 0,
+      "stationHolders": [
+        "HALDENVASSDRAGETS BRUKSEIERFORENING"
+      ],
+      "wigosId": "0-578-0-1650"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN90450",
+      "name": "TROMSØ",
+      "shortName": "Tromsø (Vervarslinga)",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1026,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          18.9368,
+          69.6537
+        ],
+        "nearest": false
+      },
+      "masl": 100,
+      "validFrom": "1895-08-01T00:00:00.000Z",
+      "county": "TROMS",
+      "countyId": 55,
+      "municipality": "TROMSØ",
+      "municipalityId": 5501,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01026",
+        "0-20008-0-TRO",
+        "1",
+        "10.70.11.2:6785 (logger) ; 10.70.11.3:4001(1 min visning)"
+      ],
+      "wigosId": "0-20000-0-01026"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN77850",
+      "name": "SUSENDAL",
+      "shortName": "Susendal",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          14.2458,
+          65.3675
+        ],
+        "nearest": false
+      },
+      "masl": 496,
+      "validFrom": "1895-07-01T00:00:00.000Z",
+      "county": "NORDLAND",
+      "countyId": 18,
+      "municipality": "HATTFJELLDAL",
+      "municipalityId": 1826,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-77850"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN50540",
+      "name": "BERGEN - FLORIDA",
+      "shortName": "Bergen",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1317,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          5.3327,
+          60.383
+        ],
+        "nearest": false
+      },
+      "masl": 12,
+      "validFrom": "1949-11-28T00:00:00.000Z",
+      "county": "VESTLAND",
+      "countyId": 46,
+      "municipality": "BERGEN",
+      "municipalityId": 4601,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01317",
+        "10.249.0.159",
+        "10.249.2.77"
+      ],
+      "wigosId": "0-20000-0-01317"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN93700",
+      "name": "KAUTOKEINO",
+      "shortName": "Kautokeino (Guovdageaidnu)",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1047,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          23.0349,
+          68.9964
+        ],
+        "nearest": false
+      },
+      "masl": 307,
+      "validFrom": "1868-01-01T00:00:00.000Z",
+      "county": "FINNMARK",
+      "countyId": 56,
+      "municipality": "KAUTOKEINO",
+      "municipalityId": 5612,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01047",
+        "10.249.0.210",
+        "10.249.2.90"
+      ],
+      "wigosId": "0-20000-0-01047"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN63420",
+      "name": "SUNNDALSØRA III",
+      "shortName": "Sunndalsøra",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          8.5473,
+          62.6785
+        ],
+        "nearest": false
+      },
+      "masl": 6,
+      "validFrom": "1954-06-01T00:00:00.000Z",
+      "county": "MØRE OG ROMSDAL",
+      "countyId": 15,
+      "municipality": "SUNNDAL",
+      "municipalityId": 1563,
+      "ontologyId": 0,
+      "stationHolders": [
+        "HYDRO ALUMINIUM SUNNDAL",
+        "MET.NO"
+      ],
+      "externalIds": [
+        "10.249.1.148"
+      ],
+      "wigosId": "0-578-0-63420"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN42650",
+      "name": "FLEKKEFJORD",
+      "shortName": "Flekkefjord",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          6.6498,
+          58.2839873
+        ],
+        "nearest": false
+      },
+      "masl": 5,
+      "validFrom": "1940-11-01T00:00:00.000Z",
+      "county": "AGDER",
+      "countyId": 42,
+      "municipality": "FLEKKEFJORD",
+      "municipalityId": 4207,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-42650"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN66850",
+      "name": "KVIKNE I ØSTERDAL",
+      "shortName": "Kvikne",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          10.271,
+          62.5962
+        ],
+        "nearest": false
+      },
+      "masl": 549,
+      "validFrom": "1895-07-01T00:00:00.000Z",
+      "county": "INNLANDET",
+      "countyId": 34,
+      "municipality": "TYNSET",
+      "municipalityId": 3427,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-66850"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN94800",
+      "name": "REPVÅG",
+      "shortName": "Repvåg",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          25.6161,
+          70.7731
+        ],
+        "nearest": false
+      },
+      "masl": 3,
+      "validFrom": "1957-01-01T00:00:00.000Z",
+      "county": "FINNMARK",
+      "countyId": 56,
+      "municipality": "NORDKAPP",
+      "municipalityId": 5620,
+      "ontologyId": 0,
+      "stationHolders": [
+        "AREA NETT AS"
+      ],
+      "wigosId": "0-578-0-94800"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN54600",
+      "name": "MARISTOVA",
+      "shortName": "Maristova",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          8.0368593,
+          61.1098838
+        ],
+        "nearest": false
+      },
+      "masl": 806,
+      "validFrom": "1895-01-01T00:00:00.000Z",
+      "county": "VESTLAND",
+      "countyId": 46,
+      "municipality": "LÆRDAL",
+      "municipalityId": 4642,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "10.249.1.231"
+      ],
+      "wigosId": "0-578-0-54600"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN73800",
+      "name": "TUNNSJØ",
+      "shortName": "Tunnsjø",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          13.6506,
+          64.6837
+        ],
+        "nearest": false
+      },
+      "masl": 376,
+      "validFrom": "1907-01-01T00:00:00.000Z",
+      "county": "TRØNDELAG",
+      "countyId": 50,
+      "municipality": "LIERNE",
+      "municipalityId": 5042,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-73800"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN14550",
+      "name": "PRESTSTULEN",
+      "shortName": "Preststulen",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          9.0084,
+          61.9225
+        ],
+        "nearest": false
+      },
+      "masl": 823,
+      "validFrom": "1950-09-01T00:00:00.000Z",
+      "county": "INNLANDET",
+      "countyId": 34,
+      "municipality": "VÅGÅ",
+      "municipalityId": 3435,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-14550"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN47300",
+      "name": "UTSIRA FYR",
+      "shortName": "Utsira",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1403,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          4.8723,
+          59.3065
+        ],
+        "nearest": false
+      },
+      "masl": 55,
+      "validFrom": "1860-01-01T00:00:00.000Z",
+      "county": "ROGALAND",
+      "countyId": 11,
+      "municipality": "UTSIRA",
+      "municipalityId": 1151,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01403",
+        "10.249.0.16",
+        "10.249.2.161"
+      ],
+      "wigosId": "0-20000-0-01403"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN38600",
+      "name": "MYKLAND",
+      "shortName": "Mykland",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          8.2872126,
+          58.6322074
+        ],
+        "nearest": false
+      },
+      "masl": 245,
+      "validFrom": "1895-07-01T00:00:00.000Z",
+      "county": "AGDER",
+      "countyId": 42,
+      "municipality": "FROLAND",
+      "municipalityId": 4214,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "wigosId": "0-578-0-38600"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN25540",
+      "name": "BAKKO I HOL",
+      "shortName": "Hol",
+      "country": "Norge",
+      "countryCode": "NO",
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          8.0059127,
+          60.6792467
+        ],
+        "nearest": false
+      },
+      "masl": 969,
+      "validFrom": "1949-10-22T00:00:00.000Z",
+      "county": "BUSKERUD",
+      "countyId": 33,
+      "municipality": "HOL",
+      "municipalityId": 3330,
+      "ontologyId": 0,
+      "stationHolders": [
+        "E-CO ENERGI AS"
+      ],
+      "externalIds": [
+        "10.249.1.15"
+      ],
+      "wigosId": "0-578-0-25540"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN71550",
+      "name": "ØRLAND III",
+      "shortName": "Ørland",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1241,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          9.6104,
+          63.7044
+        ],
+        "nearest": false
+      },
+      "masl": 10,
+      "validFrom": "1954-07-01T00:00:00.000Z",
+      "county": "TRØNDELAG",
+      "countyId": 50,
+      "municipality": "ØRLAND",
+      "municipalityId": 5057,
+      "ontologyId": 0,
+      "stationHolders": [
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01241",
+        "10.249.0.56",
+        "ENOL"
+      ],
+      "icaoCodes": [
+        "ENOL"
+      ],
+      "wigosId": "0-20000-0-01241"
+    },
+    {
+      "@type": "SensorSystem",
+      "id": "SN89350",
+      "name": "BARDUFOSS",
+      "shortName": "Bardufoss",
+      "country": "Norge",
+      "countryCode": "NO",
+      "wmoId": 1023,
+      "geometry": {
+        "@type": "Point",
+        "coordinates": [
+          18.5437,
+          69.0577
+        ],
+        "nearest": false
+      },
+      "masl": 76,
+      "validFrom": "1940-07-01T00:00:00.000Z",
+      "county": "TROMS",
+      "countyId": 55,
+      "municipality": "MÅLSELV",
+      "municipalityId": 5524,
+      "ontologyId": 0,
+      "stationHolders": [
+        "AVINOR",
+        "MET.NO"
+      ],
+      "externalIds": [
+        "0-20000-0-01023",
+        "10.249.0.36",
+        "10.249.1.46",
+        "10.249.2.173",
+        "ENDU"
+      ],
+      "icaoCodes": [
+        "ENDU"
+      ],
+      "wigosId": "0-20000-0-01023"
+    }
+  ]
+}
