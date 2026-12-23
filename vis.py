@@ -231,7 +231,7 @@ cbar = fig.colorbar(
     extend="both",
 )
 
-cbar.ax.tick_params(labelsize=SMALL)  # drop cbar.set_label(...)
+cbar.ax.tick_params(labelsize=SMALL)
 
 geo_ax.legend(
     [nodata],
@@ -529,5 +529,5 @@ ani = FuncAnimation(
     fig, show_month, frames=frame_months, interval=500, cache_frame_data=False
 )
 
-fig.savefig("norway_map.png", bbox_inches="tight")
+fig.savefig("norway_map.png", bbox_inches="tight", dpi=300)
 plt.show()
